@@ -49,4 +49,4 @@ com.example.geomomentdiary
 
 ## 👩‍💻 Disusun oleh
 
-Nisya — Program Studi Sistem Komputer / Teknologi Informasi
+Anisyah Lubis (2414370018)
