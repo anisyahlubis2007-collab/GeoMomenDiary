@@ -2,7 +2,7 @@
 
 Aplikasi buku harian digital berbasis Android yang memungkinkan pengguna mencatat momen penting dalam bentuk teks, foto (diambil langsung dari kamera), dan lokasi geografis (latitude/longitude) secara otomatis.
 
-Dikembangkan sebagai Tugas Ujian Akhir Semester (UAS) mata kuliah Pemrograman Mobile.
+Dikembangkan sebagai Tugas Ujian Akhir Semester (UAS) mata kuliah Pemrograman Perangkat Bergerak.
 
 ---
 
